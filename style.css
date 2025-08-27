@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #255e5a;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  background-color: #3a1e1e;
+  color: white;
+  display: inline-block;
+  padding: 10px 30px;
+  font-size: 32px;
+  border-radius: 5px;
+}
+
+.outer-box {
+  margin-top: 30px;
+  border: 5px solid red; /* Margin ko‘rsatuvchi tashqi qizil ramka */
+  background-color: black; /* Border ko‘rinishi uchun qora fon */
+  padding: 20px;
+  display: inline-block;
+}
+
+.content-box {
+  background-color: #33f3b5;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: left;
+  color: black;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
